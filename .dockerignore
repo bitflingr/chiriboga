@@ -1,0 +1,18 @@
+.git
+.gitignore
+.dockerignore
+Dockerfile
+docker-compose.yml
+docs/
+LICENSE
+README.md
+
+# Dev-time Go tool for generating card set JSON; not needed at runtime.
+setgen/
+
+# Host-side asset fetcher.
+scripts/
+
+# Card art is ~45MB and changes independently of the code; docker-compose bind
+# mounts it at runtime instead. Populate it with scripts/fetch-images.sh.
+images/
